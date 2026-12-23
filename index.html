@@ -4440,6 +4440,7 @@
 
     function renderCalendar() {
       const wrap = document.getElementById('calendarWrap');
+      if (!state.calendar.length && state.sources.calendar === 'err') { wrap.innerHTML = '<div class="empty-state" role="status"><h4>داده‌های تقویم دریافت نشد</h4><p>منبع داده در دسترس نیست یا پاسخی نداشت. دوباره تلاش کنید.</p></div>'; return; }
       if (!state.calendar.length) {
         wrap.innerHTML = `<div class="empty-state"><div class="empty-icon" aria-hidden="true">📅</div><h4>داده‌ای در تقویم موجود نیست</h4><p style="font-size:13px;">دکمه «بروزرسانی تقویم» را کلیک کنید.</p></div>`;
         return;
@@ -4465,6 +4466,7 @@
       }).join('');
 
       wrap.innerHTML = `<table><thead><tr><th>زمان تهران</th><th>ارز</th><th>رویداد</th><th>اهمیت</th><th>قبلی</th><th>پیش‌بینی</th><th>واقعی</th></tr></thead><tbody>${rows}</tbody></table>`;
+      if (state.sources.calendar !== 'ok') { wrap.insertAdjacentHTML('afterbegin', '<div role="status" style="padding:12px;margin-bottom:12px;border:1px solid var(--orange);border-radius:12px;color:var(--orange)">داده‌های ذخیره‌شده ممکن است قدیمی باشند؛ برای به‌روزرسانی دوباره تلاش کنید.</div>'); }
     }
 
     function renderPerformance() {
@@ -4983,7 +4985,7 @@
       if (state.oil.price) state.sources.oil = 'ok';
       if (state.iran.usd) state.sources.iran = state.iran.source === 'official-ref' ? 'warn' : 'ok';
       if (state.news.length) state.sources.news = 'ok';
-      if (state.calendar.length) state.sources.calendar = 'ok';
+      if (state.calendar.length) state.sources.calendar = 'warn';
       if (state.signals.length) state.sources.klines = 'ok';
 
       applyTheme(loadLS(KEYS.theme, 'dark'));
