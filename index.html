@@ -2435,11 +2435,6 @@
 
     async function fetchOil() {
       let price = null, source = null;
-      for (const inst of ['XTI-USDT-SWAP', 'USOIL-USDT-SWAP', 'XBR-USDT-SWAP']) {
-        const d = await fetchJsonSmart(`https://www.okx.com/api/v5/market/ticker?instId=${inst}`, 5500);
-        const p = Number(d?.data?.[0]?.last);
-        if (Number.isFinite(p) && p > 20 && p < 200) { price = p; source = `OKX ${inst}`; break; }
-      }
       if (!price) {
         const csv = await fetchTextSmart('https://stooq.com/q/l/?s=cl.f&f=sd2t2ohlcv&h&e=csv', 6000);
         if (csv) {
