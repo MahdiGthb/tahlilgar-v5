@@ -4432,7 +4432,7 @@
                 ${badge}
               </div>
             </div>
-            <a class="news-title" href="${escapeHtml(safeUrl(n.link))}" target="_blank" rel="noopener noreferrer">${escapeHtml(n.title)}</a>
+            <a class="news-title" href="${escapeHtml(safeUrl(n.link))}" target="_blank" rel="noopener noreferrer">${escapeHtml(String(n.title ?? '').replace(/&amp;/g, '&'))}</a>
           </div>
         `;
       }).join('');
