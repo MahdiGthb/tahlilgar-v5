@@ -1394,7 +1394,7 @@
       </nav>
 
       <div class="sidebar-footer">
-        <button id="themeToggleBtn" class="theme-btn glass-soft" type="button" aria-label="تغییر تم تاریک و روشن">
+        <button id="themeToggleBtn" class="theme-btn glass-soft" type="button" aria-labelledby="themeLabel">
           <span id="themeLabel">حالت تاریک (شیشه‌ای)</span>
           <span class="theme-pill" aria-hidden="true"></span>
         </button>
@@ -1469,24 +1469,24 @@
             <button type="button" class="btn btn-orange-soft btn-sm" data-action="retry-iran">دریافت مجدد نرخ آزاد</button>
           </div>
 
-          <div class="sec-head"><h3 class="sec-title">مدیریت سرمایه و ریسک حساب</h3></div>
+          <div class="sec-head"><h2 class="sec-title">مدیریت سرمایه و ریسک حساب</h2></div>
           <div id="accountStatsGrid" class="grid-4"></div>
 
-          <div class="sec-head"><h3 class="sec-title">وضعیت معاملات و فرصت‌های اسکن</h3></div>
+          <div class="sec-head"><h2 class="sec-title">وضعیت معاملات و فرصت‌های اسکن</h2></div>
           <div id="marketSummaryGrid" class="grid-3"></div>
 
           <div class="sec-head">
-            <h3 class="sec-title">وضعیت منابع داده (زنده)</h3>
+            <h2 class="sec-title">وضعیت منابع داده (زنده)</h2>
             <span id="lastScanText" style="font-size:12px;color:var(--text-2);">هنوز اسکن انجام نشده</span>
           </div>
           <div id="sourcesGrid" class="grid-6"></div>
 
-          <div class="sec-head"><h3 class="sec-title">قیمت‌های لحظه‌ای جهانی و بازار آزاد ایران</h3></div>
+          <div class="sec-head"><h2 class="sec-title">قیمت‌های لحظه‌ای جهانی و بازار آزاد ایران</h2></div>
           <div id="pricesGrid" class="grid-4"></div>
           <div id="iranGoldGrid" class="grid-2"></div>
 
           <div class="sec-head">
-            <h3 class="sec-title">ماتریس هم‌بستگی بازارها (Correlation)</h3>
+            <h2 class="sec-title">ماتریس هم‌بستگی بازارها (Correlation)</h2>
             <span id="corrMeta" style="font-size:12px;color:var(--text-2);">بر اساس بازده واقعی کندل‌های ۴ ساعته/روزانه</span>
           </div>
           <div id="corrGrid" class="corr-grid"></div>
@@ -1495,7 +1495,7 @@
         <!-- 2. SIGNALS -->
         <section id="view-signals" class="view-section">
           <div class="sec-head">
-            <h3 class="sec-title">تحلیل سفارشی و سناریوی شرطی</h3>
+            <h2 class="sec-title">تحلیل سفارشی و سناریوی شرطی</h2>
             <button type="button" class="btn btn-primary btn-sm" data-action="full-scan">اسکن مجدد همه دارایی‌ها</button>
           </div>
 
@@ -1550,7 +1550,7 @@
         <!-- 3. ORDERS -->
         <section id="view-orders" class="view-section">
           <div class="sec-head">
-            <h3 class="sec-title">مدیریت سفارش‌ها و معاملات</h3>
+            <h2 class="sec-title">مدیریت سفارش‌ها و معاملات</h2>
             <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
               <button type="button" id="reviewOpenBtn" class="btn btn-blue btn-sm" data-action="review-open-orders">بررسی مجدد سفارش‌های باز</button>
               <div id="orderTabs" class="tabs glass-soft" role="tablist" aria-label="فیلتر وضعیت سفارش‌ها">
@@ -1568,7 +1568,7 @@
         <!-- 4. NEWS -->
         <section id="view-news" class="view-section">
           <div class="sec-head">
-            <h3 class="sec-title">اخبار کلان و کریپتو (۵ فید RSS)</h3>
+            <h2 class="sec-title">اخبار کلان و کریپتو (۵ فید RSS)</h2>
             <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
               <input id="newsSearch" type="search" class="input" style="width:210px;min-height:38px;padding:7px 12px;" placeholder="جستجوی خبر..." aria-label="جستجوی خبر" />
               <button type="button" class="btn btn-blue btn-sm" data-action="refresh-news">بروزرسانی اخبار</button>
@@ -1580,15 +1580,16 @@
         <!-- 5. CALENDAR -->
         <section id="view-calendar" class="view-section">
           <div class="sec-head">
-            <h3 class="sec-title">تقویم اقتصادی (زمان رسمی تهران)</h3>
+            <h2 class="sec-title">تقویم اقتصادی (زمان رسمی تهران)</h2>
             <button type="button" class="btn btn-blue btn-sm" data-action="refresh-calendar">بروزرسانی تقویم</button>
           </div>
+          <p style="font-size:13px;margin-bottom:12px">فقط زمان‌بندی انتشار آمار <a style="color:inherit;text-decoration:underline" href="https://www.bea.gov/news/schedule" target="_blank" rel="noopener noreferrer">ادارهٔ تحلیل اقتصادی آمریکا (BEA)</a> در ۹۰ روز آینده نمایش داده می‌شود. این تقویم جهانی نیست. اهمیت رویدادها برآورد برنامه است. پیش‌بینی و نتیجه در این منبع ارائه نمی‌شود.</p>
           <div id="calendarWrap" class="table-wrap glass"></div>
         </section>
 
         <!-- 6. PERFORMANCE -->
         <section id="view-performance" class="view-section">
-          <div class="sec-head"><h3 class="sec-title">کارنامه و آمار عملکرد</h3></div>
+          <div class="sec-head"><h2 class="sec-title">کارنامه و آمار عملکرد</h2></div>
           <div id="perfStatsGrid" class="grid-4"></div>
           <div id="perfBreakdownGrid" class="grid-3"></div>
           <div id="perfClosedHistory"></div>
@@ -1596,17 +1597,17 @@
 
         <!-- 7. SETTINGS & HEALTH TESTS -->
         <section id="view-settings" class="view-section">
-          <div class="sec-head"><h3 class="sec-title">تنظیمات حساب، اعتبار سیگنال و مدیریت ریسک</h3></div>
+          <div class="sec-head"><h2 class="sec-title">تنظیمات حساب، اعتبار سیگنال و مدیریت ریسک</h2></div>
           <div class="panel glass">
             <form id="settingsForm">
               <div class="form-grid">
-                <div class="field"><label for="setBalance">موجودی حساب (USDT)</label><input id="setBalance" type="number" step="1" min="10" class="input tabular" /></div>
-                <div class="field"><label for="setRisk">ریسک هر معامله (0.01 = ۱٪)</label><input id="setRisk" type="number" step="0.001" min="0.001" max="0.2" class="input tabular" /></div>
-                <div class="field"><label for="setMaxRisk">حداکثر ریسک باز کل (0.03 = ۳٪)</label><input id="setMaxRisk" type="number" step="0.005" min="0.005" max="0.5" class="input tabular" /></div>
-                <div class="field"><label for="setLeverage">اهرم (Leverage)</label><input id="setLeverage" type="number" step="1" min="1" max="100" class="input tabular" /></div>
-                <div class="field"><label for="setMaxTrades">حداکثر معاملات باز هم‌زمان</label><input id="setMaxTrades" type="number" step="1" min="1" max="20" class="input tabular" /></div>
-                <div class="field"><label for="setMinRR">حداقل نسبت ریسک به ریوارد (R:R)</label><input id="setMinRR" type="number" step="0.1" min="1" max="10" class="input tabular" /></div>
-                <div class="field"><label for="setValidityHours">سقف حداکثر اعتبار (ساعت)</label><input id="setValidityHours" type="number" step="1" min="2" max="48" class="input tabular" /></div>
+                <div class="field"><label for="setBalance">موجودی حساب (USDT)</label><input id="setBalance" type="number" required step="1" min="10" class="input tabular" /></div>
+                <div class="field"><label for="setRisk">ریسک هر معامله (0.01 = ۱٪)</label><input id="setRisk" type="number" required step="0.001" min="0.001" max="0.2" class="input tabular" /></div>
+                <div class="field"><label for="setMaxRisk">حداکثر ریسک باز کل (0.03 = ۳٪)</label><input id="setMaxRisk" type="number" required step="0.005" min="0.005" max="0.5" class="input tabular" /></div>
+                <div class="field"><label for="setLeverage">اهرم (Leverage)</label><input id="setLeverage" type="number" required step="1" min="1" max="100" class="input tabular" /></div>
+                <div class="field"><label for="setMaxTrades">حداکثر معاملات باز هم‌زمان</label><input id="setMaxTrades" type="number" required step="1" min="1" max="20" class="input tabular" /></div>
+                <div class="field"><label for="setMinRR">حداقل نسبت ریسک به ریوارد (R:R)</label><input id="setMinRR" type="number" required step="0.1" min="1" max="10" class="input tabular" /></div>
+                <div class="field"><label for="setValidityHours">سقف حداکثر اعتبار (ساعت)</label><input id="setValidityHours" type="number" required step="1" min="2" max="48" class="input tabular" /></div>
                 <div class="field" style="justify-content:flex-end;">
                   <label class="checkbox-row" for="setAutoValidity">
                     <input id="setAutoValidity" type="checkbox" checked />
@@ -1631,7 +1632,7 @@
 
           <div class="panel glass">
             <div class="sec-head">
-              <h3 class="sec-title">🧪 تست‌های سلامت و بررسی زنده (۲۸ تست)</h3>
+              <h2 class="sec-title">🧪 تست‌های سلامت و بررسی زنده (۲۸ تست)</h2>
               <button type="button" class="btn btn-blue btn-sm" data-action="run-tests">اجرای ۲۸ تست سلامت</button>
             </div>
             <div id="healthTestSummary" style="margin-top:10px;font-size:13px;color:var(--text-2);">برای بررسی دقیق منطق محاسباتی، تطابق قیمت طلا و سکه و سلامت داده‌های زنده روی دکمه کلیک کنید.</div>
@@ -1639,7 +1640,7 @@
           </div>
 
           <div class="panel glass-soft">
-            <h4 style="margin-bottom:10px;font-weight:800;">قوانین هسته معاملاتی AI Trading Analyst v5</h4>
+            <h3 style="margin-bottom:10px;font-weight:800;font-size:1rem;">قوانین هسته معاملاتی AI Trading Analyst v5</h3>
             <ul style="padding-right:20px;color:var(--text-2);font-size:13px;display:flex;flex-direction:column;gap:6px;">
               <li>امتیاز نهایی به‌صورت تطبیقی محاسبه می‌شود: در صورت وجود خبر مرتبط (۵۲٪ تکنیکال چندتایم‌فریمی، ۲۳٪ اخبار، ۱۵٪ تقویم و ۱۰٪ کیفیت داده) و در نبود خبر (۷۰٪ تکنیکال، ۱۸٪ تقویم و ۱۲٪ کیفیت داده) به‌همراه تعدیل هم‌راستایی MTF.</li>
               <li>اعتبار زمانی هر سیگنال به‌صورت هوشمند بر اساس نوسان (ATR)، فاصله تا نقطه ورود، نوع سناریو و تقویم اقتصادی بین ۱ تا سقف تعیین‌شده محاسبه می‌شود و اگر رویداد مهم نزدیک باشد، کوتاه‌تر می‌گردد.</li>
@@ -1656,7 +1657,7 @@
 
   <!-- Floating Ultra-Transparent Bottom Liquid Glass Bar (Desktop Info + Mobile Scrubbable Dock) -->
   <div id="bottomGlassBar" class="bottom-glass-bar">
-    <div class="bottom-desktop-info">
+    <div class="bottom-desktop-info" role="contentinfo">
       <span>AI Trading Analyst v5 · طراحی Liquid Glass</span>
       <span id="bottomStatusText" class="tabular">آماده اسکن بازار</span>
     </div>
@@ -1710,7 +1711,7 @@
       orders: 'v5_orders',
       signals: 'v5_signals',
       news: 'v5_news',
-      calendar: 'v5_calendar',
+      calendar: 'v5_calendar_bea',
       theme: 'v5_theme',
       metals: 'v5_metals',
       oil: 'v5_oil',
@@ -1739,7 +1740,7 @@
       PAXGUSDT: { pair: 'PAXG/USDT', label: 'طلای دیجیتال', base: 'PAXG', kind: 'crypto' },
       XAUUSD: { pair: 'XAU/USD', label: 'طلای جهانی', base: 'XAU', kind: 'commodity', okx: ['XAU-USDT-SWAP'], yahoo: 'GC=F' },
       XAGUSD: { pair: 'XAG/USD', label: 'نقره جهانی', base: 'XAG', kind: 'commodity', okx: ['XAG-USDT-SWAP'], yahoo: 'SI=F' },
-      WTIUSD: { pair: 'WTI/USD', label: 'نفت خام WTI', base: 'WTI', kind: 'commodity', okx: ['XTI-USDT-SWAP', 'USOIL-USDT-SWAP'], yahoo: 'CL=F' }
+      WTIUSD: { pair: 'WTI/USD', label: 'نفت خام WTI', base: 'WTI', kind: 'commodity', okx: ['CL-USDT-SWAP'], yahoo: 'CL=F' }
     };
     const CORR_ASSETS = ['BTCUSDT', 'XAUUSD', 'XAGUSD', 'WTIUSD'];
     function formatPairLabel(symbol) {
@@ -2083,11 +2084,19 @@
     }
 
     // ==================== NETWORK & CORS PROXY ENGINE ====================
+    const cooldowns = new Map();
     async function fetchTimeout(url, ms = 6500, options = {}) {
+      const host = new URL(url, location.href).hostname;
+      if (Date.now() < (cooldowns.get(host) || 0)) throw new Error('Rate limited');
       const ctrl = new AbortController();
       const id = setTimeout(() => ctrl.abort(), ms);
       try {
         const res = await fetch(url, { ...options, signal: ctrl.signal, cache: 'no-store' });
+        if (res.status === 429) {
+          const retry = res.headers.get('Retry-After');
+          const until = Number.isFinite(Number(retry)) ? Date.now() + Number(retry) * 1000 : Date.parse(retry);
+          cooldowns.set(host, Math.max(Date.now() + 60000, until || 0));
+        }
         if (!res.ok) throw new Error('HTTP ' + res.status);
         return res;
       } finally {
@@ -2129,58 +2138,42 @@
         { type: 'direct', url },
         { type: 'raw', url: `https://api.allorigins.win/raw?url=${enc}` },
         { type: 'raw', url: `https://api.codetabs.com/v1/proxy?quest=${enc}` },
-        { type: 'raw', url: `https://corsproxy.io/?url=${enc}` },
-        { type: 'jina', url: `https://r.jina.ai/${url}` },
-        { type: 'allorigins-get', url: `https://api.allorigins.win/get?url=${enc}` },
-        { type: 'raw', url: `https://api.cors.lol/?url=${enc}` },
-        { type: 'raw', url: `https://cors.eu.org/${url}` }
+        { type: 'raw', url: `https://corsproxy.io/?url=${enc}` }
       ];
     }
 
+    async function trySources(attempts) {
+      try { return await attempts[0](); }
+      catch (err) {
+        if (err.message === 'HTTP 429' || err.message === 'Rate limited') throw err;
+        return Promise.any(attempts.slice(1).map(run => run()));
+      }
+    }
+
     async function fetchJsonSmart(url, ms = 7000) {
-      const attempts = buildProxyUrls(url).map(async item => {
+      const attempts = buildProxyUrls(url).map(item => async () => {
         const res = await fetchTimeout(item.url, ms);
         const txt = await res.text();
-        if (item.type === 'allorigins-get') {
-          const wrap = JSON.parse(txt);
-          const parsed = typeof wrap.contents === 'string' ? extractJson(wrap.contents) : wrap.contents;
-          if (!parsed) throw new Error('Invalid allorigins contents');
-          return parsed;
-        }
-        if (item.type === 'jina') {
-          const j1 = extractJson(txt);
-          if (j1 && typeof j1.data === 'string') {
-            const inner = extractJson(j1.data);
-            if (inner) return inner;
-          }
-          if (j1) return j1;
-          throw new Error('No JSON in jina');
-        }
         const parsed = extractJson(txt);
         if (!parsed) throw new Error('Invalid JSON');
         return parsed;
       });
       try {
-        return await Promise.any(attempts);
+        return await trySources(attempts);
       } catch {
         return null;
       }
     }
 
     async function fetchTextSmart(url, ms = 7000) {
-      const attempts = buildProxyUrls(url).map(async item => {
+      const attempts = buildProxyUrls(url).map(item => async () => {
         const res = await fetchTimeout(item.url, ms);
         const txt = await res.text();
         if (!txt || txt.length < 20) throw new Error('Empty');
-        if (item.type === 'allorigins-get') {
-          const wrap = JSON.parse(txt);
-          if (!wrap.contents) throw new Error('Empty contents');
-          return wrap.contents;
-        }
         return txt;
       });
       try {
-        return await Promise.any(attempts);
+        return await trySources(attempts);
       } catch {
         return null;
       }
@@ -2193,7 +2186,8 @@
       for (const c of arr) {
         if (!c) continue;
         const t = Number(c.t), o = Number(c.o), h = Number(c.h), l = Number(c.l), cl = Number(c.c), v = Number(c.v || 0);
-        if (t > 0 && Number.isFinite(o) && Number.isFinite(h) && Number.isFinite(l) && Number.isFinite(cl) && cl > 0 && h >= l) {
+        if (Number.isSafeInteger(t) && t > 0 && t <= Date.now() + 60000 &&
+            [o, h, l, cl].every(n => Number.isFinite(n) && n > 0) && h >= Math.max(o, cl) && l <= Math.min(o, cl)) {
           map.set(t, { t, o, h, l, c: cl, v: Number.isFinite(v) && v >= 0 ? v : 0 });
         }
       }
@@ -2253,7 +2247,7 @@
         const yhUrl = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(meta.yahoo)}?interval=${yCfg.int}&range=${yCfg.range}`;
         const yhData = await fetchJsonSmart(yhUrl, 7500);
         let c = parseYahooChartCandles(yhData);
-        if (interval === '4h' && c.length >= 40) {
+        if (interval === '4h') {
           // Aggregate 1h bars cleanly into 4h UTC buckets
           const buckets = new Map();
           for (const bar of c) {
@@ -2295,16 +2289,9 @@
       }
       const key = `${symbol}_${interval}`;
       const base = symbol.replace('USDT', '');
-      const bybitInt = { '15m': '15', '1h': '60', '4h': '240', '1d': 'D' }[interval] || '60';
       const okxInt = { '15m': '15m', '1h': '1H', '4h': '4H', '1d': '1D' }[interval] || '1H';
       const krakenInt = { '15m': 15, '1h': 60, '4h': 240, '1d': 1440 }[interval] || 60;
       const krakenPair = (base === 'BTC' ? 'XBT' : base) + 'USD';
-
-      const ccEndpoint = interval === '15m'
-        ? `https://min-api.cryptocompare.com/data/v2/histominute?fsym=${base}&tsym=USD&limit=${limit}&aggregate=15`
-        : interval === '1d'
-        ? `https://min-api.cryptocompare.com/data/v2/histoday?fsym=${base}&tsym=USD&limit=${limit}`
-        : `https://min-api.cryptocompare.com/data/v2/histohour?fsym=${base}&tsym=USD&limit=${limit}&aggregate=${interval === '4h' ? 4 : 1}`;
 
       const parseBinance = d => {
         if (!Array.isArray(d)) throw new Error('Not binance array');
@@ -2318,24 +2305,6 @@
 
       const providers = [
         wrap('Binance Vision', () => fetchTimeout(`https://data-api.binance.vision/api/v3/klines?symbol=${symbol}&interval=${interval}&limit=${limit}`, 6500).then(r => r.json()).then(parseBinance)),
-        wrap('Binance', () => fetchTimeout(`https://api.binance.com/api/v3/klines?symbol=${symbol}&interval=${interval}&limit=${limit}`, 6000).then(r => r.json()).then(parseBinance)),
-        wrap('Binance API1', () => fetchTimeout(`https://api1.binance.com/api/v3/klines?symbol=${symbol}&interval=${interval}&limit=${limit}`, 6000).then(r => r.json()).then(parseBinance)),
-        wrap('Binance API4', () => fetchTimeout(`https://api4.binance.com/api/v3/klines?symbol=${symbol}&interval=${interval}&limit=${limit}`, 6000).then(r => r.json()).then(parseBinance)),
-        wrap('CryptoCompare', () => fetchTimeout(ccEndpoint, 6500).then(r => r.json()).then(d => {
-          const rows = d?.Data?.Data;
-          if (!Array.isArray(rows)) throw new Error('CC fail');
-          return normalizeCandles(rows.map(x => ({ t: x.time * 1000, o: x.open, h: x.high, l: x.low, c: x.close, v: x.volumefrom })));
-        })),
-        wrap('Bytick', () => fetchTimeout(`https://api.bytick.com/v5/market/kline?category=spot&symbol=${symbol}&interval=${bybitInt}&limit=${limit}`, 6500).then(r => r.json()).then(d => {
-          const rows = d?.result?.list;
-          if (!Array.isArray(rows)) throw new Error('Bytick fail');
-          return normalizeCandles(rows.map(k => ({ t: Number(k[0]), o: k[1], h: k[2], l: k[3], c: k[4], v: k[5] })));
-        })),
-        wrap('Bybit', () => fetchTimeout(`https://api.bybit.com/v5/market/kline?category=spot&symbol=${symbol}&interval=${bybitInt}&limit=${limit}`, 6500).then(r => r.json()).then(d => {
-          const rows = d?.result?.list;
-          if (!Array.isArray(rows)) throw new Error('Bybit fail');
-          return normalizeCandles(rows.map(k => ({ t: Number(k[0]), o: k[1], h: k[2], l: k[3], c: k[4], v: k[5] })));
-        })),
         wrap('OKX', () => fetchTimeout(`https://www.okx.com/api/v5/market/candles?instId=${base}-USDT&bar=${okxInt}&limit=${limit}`, 6500).then(r => r.json()).then(d => {
           const rows = d?.data;
           if (!Array.isArray(rows)) throw new Error('OKX fail');
@@ -2352,20 +2321,13 @@
       ];
 
       try {
-        const res = await Promise.any(providers.map(fn => fn()));
+        // Prefer the public market-data endpoint. Start other exchanges only on failure.
+        const [primary, ...fallbacks] = providers;
+        const res = await primary().catch(() => Promise.any(fallbacks.map(run => run())));
         state.klineSources[key] = res.source;
         state.klineUpdated[key] = Date.now();
         return res.candles;
       } catch {
-        const proxied = await fetchJsonSmart(`https://data-api.binance.vision/api/v3/klines?symbol=${symbol}&interval=${interval}&limit=${limit}`);
-        if (Array.isArray(proxied)) {
-          const c = parseBinance(proxied);
-          if (c.length >= 30) {
-            state.klineSources[key] = 'Binance Vision (proxy)';
-            state.klineUpdated[key] = Date.now();
-            return c;
-          }
-        }
         return [];
       }
     }
@@ -2433,31 +2395,25 @@
       }
     }
 
-    async function fetchOil() {
-      let price = null, source = null;
-      if (!price) {
-        const csv = await fetchTextSmart('https://stooq.com/q/l/?s=cl.f&f=sd2t2ohlcv&h&e=csv', 6000);
-        if (csv) {
-          const lines = csv.trim().split('\n');
-          if (lines.length >= 2) {
-            const cols = lines[1].split(',');
-            const c = Number(cols[6]);
-            if (Number.isFinite(c) && c > 20 && c < 200) { price = c; source = 'Stooq CL.F'; }
-          }
-        }
-      }
-      if (!price) {
-        const yh = await fetchJsonSmart('https://query1.finance.yahoo.com/v8/finance/chart/CL=F?interval=1d&range=5d', 6000);
-        const p = Number(yh?.chart?.result?.[0]?.meta?.regularMarketPrice);
-        if (Number.isFinite(p) && p > 20 && p < 200) { price = p; source = 'Yahoo CL=F'; }
-      }
-
-      if (price) {
-        state.oil = { price, source, updated: Date.now() };
+    async function updateOilFromScan() {
+      const key = 'WTIUSD_1h';
+      const last = state.klinesCache[key]?.at(-1);
+      if (last && Date.now() - last.t < 2 * 3600000) {
+        state.oil = { price: last.c, source: state.klineSources[key], updated: last.t };
         saveLS(KEYS.oil, state.oil);
         state.sources.oil = 'ok';
       } else {
         state.sources.oil = state.oil.price ? 'warn' : 'err';
+        try {
+          const res = await fetchTimeout('https://www.okx.com/api/v5/market/ticker?instId=CL-USDT-SWAP');
+          const tick = (await res.json())?.data?.[0];
+          const updated = Number(tick?.ts), price = Number(tick?.last);
+          if (tick?.instId !== 'CL-USDT-SWAP' || !Number.isFinite(price) || price <= 0 ||
+              !Number.isSafeInteger(updated) || Math.abs(Date.now() - updated) > 300000) return;
+          state.oil = { price, source: 'OKX CL-USDT-SWAP', updated, ticker: true };
+          state.sources.oil = 'ok';
+          saveLS(KEYS.oil, state.oil);
+        } catch { /* retain the cached quote with its warning */ }
       }
     }
 
@@ -2629,78 +2585,57 @@
       }
     }
 
-    // ==================== ECONOMIC CALENDAR (4 LAYERS) ====================
-    function normalizeImpact(imp) {
-      if (imp === 3 || /high/i.test(String(imp))) return 'high';
-      if (imp === 2 || /medium|moderate/i.test(String(imp))) return 'medium';
-      return 'low';
+    // ==================== ECONOMIC CALENDAR ====================
+    const calendarSource = 'https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics';
+    function parseBeaCalendar(text, now = Date.now()) {
+      const events = new Map();
+      const unfolded = text.replace(/\r?\n[ \t]/g, '').replace(/\r/g, '');
+      if (!unfolded.includes('BEGIN:VCALENDAR') || !unfolded.includes('END:VCALENDAR')) return [];
+      for (const match of unfolded.matchAll(/^BEGIN:VEVENT\n([\s\S]*?)^END:VEVENT$/gm)) {
+        const block = match[1];
+        if (/^STATUS:CANCELLED$/m.test(block)) continue;
+        const title = block.match(/^SUMMARY(?:;[^:\n]*)?:(.+)$/m)?.[1].replace(/\\([,;\\])/g, '$1').trim();
+        const date = block.match(/^DTSTART(?:;[^:\n]*)?:(\d{4})(\d\d)(\d\d)T(\d\d)(\d\d)(\d\d)Z$/m);
+        if (!title || !date) continue;
+        const [, year, month, day, hh, mm, ss] = date;
+        const timestamp = Date.UTC(+year, month - 1, +day, +hh, +mm, +ss);
+        if (!Number.isFinite(timestamp) || new Date(timestamp).toISOString().replace(/\D/g,'').slice(0,14) !== date.slice(1).join('')) continue;
+        if (timestamp < now - 86400000 || timestamp > now + 90 * 86400000) continue;
+        const impact = /^(GDP\s*\(|Gross Domestic Product[, (]|Personal Income and Outlays)/i.test(title) ? 'high' : 'medium';
+        events.set(timestamp + ':' + title, { timestamp, title, currency: 'USD', impact, source: 'BEA' });
+      }
+      return validCalendar(Array.from(events.values()));
+    }
+
+    let calendarRequest;
+    let nextCalendarAttempt = 0;
+    function validCalendar(rows) {
+      if (!Array.isArray(rows)) return [];
+      return rows.filter(e => e?.source === 'BEA' && Number.isSafeInteger(e.timestamp) &&
+        Math.abs(e.timestamp) < 8640000000000000 && typeof e.title === 'string' && e.title.trim() &&
+        ['high', 'medium', 'low'].includes(e.impact)).sort((a,b) => a.timestamp - b.timestamp);
     }
 
     async function fetchCalendar() {
-      let events = [];
-      const [ffThis, ffNext] = await Promise.all([
-        fetchJsonSmart('https://nfs.faireconomy.media/ff_calendar_thisweek.json', 6500),
-        fetchJsonSmart('https://nfs.faireconomy.media/ff_calendar_nextweek.json', 6500)
-      ]);
-      for (const arr of [ffThis, ffNext]) {
-        if (Array.isArray(arr)) {
-          for (const e of arr) {
-            const ts = Date.parse(e.date);
-            if (!Number.isFinite(ts)) continue;
-            events.push({
-              timestamp: ts,
-              currency: e.country || 'USD',
-              title: e.title || 'Economic Event',
-              impact: normalizeImpact(e.impact),
-              previous: e.previous || '—',
-              forecast: e.forecast || '—',
-              actual: e.actual || '—'
-            });
-          }
+      if (calendarRequest) return calendarRequest;
+      if (Date.now() < nextCalendarAttempt) return;
+      nextCalendarAttempt = Date.now() + 60000;
+      calendarRequest = (async () => {
+        let fresh = [];
+        try {
+          const response = await fetchTimeout(calendarSource, 12000, { credentials: 'omit', referrerPolicy: 'no-referrer' });
+          fresh = parseBeaCalendar(await response.text());
+        } catch { /* Show cached events with an explicit warning on failure. */ }
+        if (fresh.some(e => e.timestamp > Date.now())) {
+          state.calendar = fresh;
+          saveLS(KEYS.calendar, fresh);
+          state.sources.calendar = 'ok';
+          nextCalendarAttempt = Date.now() + 900000;
+        } else {
+          state.sources.calendar = state.calendar.length ? 'warn' : 'err';
         }
-      }
-
-      if (!events.length) {
-        const te = await fetchJsonSmart('https://api.tradingeconomics.com/calendar?c=guest:guest&f=json', 6500);
-        if (Array.isArray(te)) {
-          events = te.slice(0, 45).map(e => ({
-            timestamp: Date.parse(e.Date),
-            currency: e.Country || 'USD',
-            title: e.Event || 'Event',
-            impact: normalizeImpact(e.Importance),
-            previous: e.Previous || '—',
-            forecast: e.Forecast || '—',
-            actual: e.Actual || '—'
-          })).filter(x => Number.isFinite(x.timestamp));
-        }
-      }
-
-      if (!events.length) {
-        const from = new Date(Date.now() - 86400000).toISOString();
-        const to = new Date(Date.now() + 7 * 86400000).toISOString();
-        const tv = await fetchJsonSmart(`https://economic-calendar.tradingview.com/events?from=${encodeURIComponent(from)}&to=${encodeURIComponent(to)}&countries=US,EU,GB,JP,CA,AU,CH,CN,DE,FR`, 6500);
-        const rows = tv?.result;
-        if (Array.isArray(rows)) {
-          events = rows.slice(0, 50).map(e => ({
-            timestamp: Date.parse(e.date),
-            currency: e.currency || e.country || 'USD',
-            title: e.title || 'Event',
-            impact: normalizeImpact(e.importance),
-            previous: e.previous ?? '—',
-            forecast: e.forecast ?? '—',
-            actual: e.actual ?? '—'
-          })).filter(x => Number.isFinite(x.timestamp));
-        }
-      }
-
-      if (events.length) {
-        events.sort((a, b) => a.timestamp - b.timestamp);
-        state.calendar = events;
-        saveLS(KEYS.calendar, state.calendar);
-        state.sources.calendar = 'ok';
-      } else {
-        state.sources.calendar = state.calendar.length ? 'warn' : 'err';
-      }
+      })();
+      try { await calendarRequest; } finally { calendarRequest = null; }
     }
 
     // ==================== TECHNICAL INDICATORS ENGINE ====================
@@ -2723,12 +2658,12 @@
         if (d > 0) gain += d; else loss -= d;
       }
       let avgG = gain / p, avgL = loss / p;
-      out[p] = avgL === 0 ? 100 : 100 - 100 / (1 + avgG / avgL);
+      out[p] = avgL === 0 ? (avgG === 0 ? 50 : 100) : 100 - 100 / (1 + avgG / avgL);
       for (let i = p + 1; i < closes.length; i++) {
         const d = closes[i] - closes[i - 1];
         avgG = (avgG * (p - 1) + (d > 0 ? d : 0)) / p;
         avgL = (avgL * (p - 1) + (d < 0 ? -d : 0)) / p;
-        out[i] = avgL === 0 ? 100 : 100 - 100 / (1 + avgG / avgL);
+        out[i] = avgL === 0 ? (avgG === 0 ? 50 : 100) : 100 - 100 / (1 + avgG / avgL);
       }
       return out;
     }
@@ -3037,12 +2972,17 @@
       const high2h = events.some(e => e.impact === 'high' && e.timestamp >= now - 10 * 60000 && e.timestamp <= now + h2);
       if (high2h) return { score: 20, risk: 'very_high' };
 
+      if (events === state.calendar && (state.sources.calendar !== 'ok' ||
+          !events.some(e => e.timestamp > now) || now >= nextCalendarAttempt)) {
+        return { score: 50, risk: 'unknown' };
+      }
       const high24h = events.some(e => e.impact === 'high' && e.timestamp > now + h2 && e.timestamp <= now + h24);
       if (high24h) return { score: 45, risk: 'high' };
 
       const med24h = events.some(e => e.impact === 'medium' && e.timestamp >= now && e.timestamp <= now + h24);
       if (med24h) return { score: 60, risk: 'medium' };
 
+      if (events === state.calendar) return { score: 50, risk: 'partial' };
       return { score: 70, risk: 'low' };
     }
 
@@ -3234,6 +3174,7 @@
       const tfResults = await Promise.all(TIMEFRAMES.map(async item => {
         const candles = await fetchKlines(symbol, item.tf, 220);
         if (candles.length) state.klinesCache[`${symbol}_${item.tf}`] = candles;
+        else delete state.klinesCache[`${symbol}_${item.tf}`];
         return { tf: item.tf, weight: item.weight, candles };
       }));
 
@@ -3319,7 +3260,7 @@
       if (waitReason) {
         return {
           symbol, status: 'WAIT', direction, reason: waitReason,
-          price: primary.price, rsi: primary.rsi, techScore, newsScore: newsDet.score, calScore: cal.score, dataQuality, finalScore,
+          price: primary.price, rsi: primary.rsi, techScore, newsScore: newsDet.score, calScore: cal.score, calendarUnknown: cal.risk === 'unknown', calendarPartial: cal.risk === 'partial', dataQuality, finalScore,
           spark: sparkCandles, analysis: primary, ...metaExtra
         };
       }
@@ -3329,7 +3270,7 @@
       if (!check.ok) {
         return {
           symbol, status: 'WAIT', direction, reason: `کنترل ایمنی سطوح: ${check.reason}`,
-          price: primary.price, rsi: primary.rsi, techScore, newsScore: newsDet.score, calScore: cal.score, dataQuality, finalScore,
+          price: primary.price, rsi: primary.rsi, techScore, newsScore: newsDet.score, calScore: cal.score, calendarUnknown: cal.risk === 'unknown', calendarPartial: cal.risk === 'partial', dataQuality, finalScore,
           spark: sparkCandles, analysis: primary, ...metaExtra
         };
       }
@@ -3341,7 +3282,7 @@
       const actionLabel = plan.orderType;
       return {
         symbol, status: direction, actionLabel,
-        price: primary.price, rsi: primary.rsi, techScore, newsScore: newsDet.score, calScore: cal.score, dataQuality, finalScore,
+        price: primary.price, rsi: primary.rsi, techScore, newsScore: newsDet.score, calScore: cal.score, calendarUnknown: cal.risk === 'unknown', calendarPartial: cal.risk === 'partial', dataQuality, finalScore,
         spark: sparkCandles, analysis: primary, plan, ...validity, ...metaExtra
       };
     }
@@ -3356,12 +3297,15 @@
       try {
         await Promise.allSettled([
           fetchMetals().then(() => fetchIranData()),
-          fetchOil(),
           fetchNews(),
           fetchCalendar()
         ]);
 
-        const sigResults = await Promise.all(SYMBOLS.map(analyzeSymbol));
+        const sigResults = [];
+        for (let i = 0; i < SYMBOLS.length; i += 3) {
+          sigResults.push(...await Promise.all(SYMBOLS.slice(i, i + 3).map(analyzeSymbol)));
+        }
+        await updateOilFromScan();
         state.correlations = computeCorrelationMatrix(state.klinesCache);
         // Refresh correlation warnings once full matrix is built
         for (const sig of sigResults) {
@@ -3426,6 +3370,10 @@
     }
 
     async function refreshCalendarOnly() {
+      if (Date.now() < nextCalendarAttempt) {
+        toast('تا امکان درخواست بعدی تقویم ' + Math.ceil((nextCalendarAttempt - Date.now()) / 1000) + ' ثانیه مانده است', 'info');
+        return;
+      }
       toast('در حال دریافت تقویم اقتصادی...', 'info');
       await fetchCalendar();
       renderCalendar();
@@ -3444,7 +3392,7 @@
       box.innerHTML = '<div class="glass-soft" style="padding:14px;border-radius:16px;">در حال تحلیل کندل‌های زنده...</div>';
 
       let candles = state.klinesCache[`${symbol}_1h`];
-      if (!candles || candles.length < 30) {
+      if (!candles || candles.length < 30 || Date.now() - (state.klineUpdated[symbol + '_1h'] || 0) > 300000) {
         candles = await fetchKlines(symbol, '1h', 220);
         if (version !== customSignalVersion) return;
         if (candles.length) state.klinesCache[`${symbol}_1h`] = candles;
@@ -3477,7 +3425,7 @@
       state.customSignal = {
         symbol, status: direction, actionLabel: plan.orderType,
         price: analysis.price, rsi: analysis.rsi,
-        techScore: analysis.score, newsScore: newsDet.score, newsHasData: newsDet.hasRelevant, calScore: cal.score,
+        techScore: analysis.score, newsScore: newsDet.score, newsHasData: newsDet.hasRelevant, calScore: cal.score, calendarUnknown: cal.risk === 'unknown', calendarPartial: cal.risk === 'partial',
         finalScore, spark: candles.slice(-35).map(c => c.c),
         dataSource: state.klineSources[`${symbol}_1h`] || null,
         dataUpdated: state.klineUpdated[`${symbol}_1h`] || Date.now(),
@@ -3993,7 +3941,7 @@
         ? `${state.metals.silverSource || 'نامشخص'} · ${state.metals.silverUpdated ? fmtTehranTime(state.metals.silverUpdated) : '—'}`
         : 'دریافت نشده (بدون تخمین)';
       const oilSub = state.oil.price
-        ? `${state.oil.source || 'نامشخص'} · ${state.oil.updated ? fmtTehranTime(state.oil.updated) : '—'}`
+        ? `${state.sources.oil === 'ok' ? '' : 'ذخیره‌شده · '}${state.oil.source || 'نامشخص'} · ${state.oil.ticker ? 'آخرین قیمت' : 'کندل'} ${state.oil.updated ? fmtTehranTime(state.oil.updated) : '—'}`
         : 'دریافت نشده';
       const usdSub = state.iran.usd
         ? `${srcLabelMap[state.iran.source] || 'نامشخص'} · ${state.iran.updated ? fmtTehranTime(state.iran.updated) : '—'}`
@@ -4002,7 +3950,7 @@
       document.getElementById('pricesGrid').innerHTML = [
         { title: 'انس طلای جهانی (XAU)', val: state.metals.gold ? `$${fmtNum(state.metals.gold)}` : '—', sub: goldSub, icon: '🥇' },
         { title: 'انس نقره جهانی (XAG)', val: state.metals.silver ? `$${fmtNum(state.metals.silver)}` : '—', sub: silverSub, icon: '🥈' },
-        { title: 'نفت خام (WTI/Brent)', val: state.oil.price ? `$${fmtNum(state.oil.price)}` : '—', sub: oilSub, icon: '🛢️' },
+        { title: 'نفت WTI · قرارداد مشتقه', val: state.oil.price ? `${fmtNum(state.oil.price)} ${state.oil.source === 'OKX CL-USDT-SWAP' ? 'USDT' : 'USD'}` : '—', sub: oilSub, icon: '🛢️' },
         { title: 'دلار آمریکا (آزاد)', val: fmtToman(state.iran.usd), sub: usdSub, icon: '💵' }
       ].map(p => `
         <div class="price-card glass">
@@ -4119,7 +4067,7 @@
       const pills = [
         `تکنیکال: ${s.techScore}`,
         newsText,
-        `تقویم: ${s.calScore}`
+        s.calendarUnknown || state.sources.calendar !== 'ok' ? 'تقویم: ریسک نامشخص' : s.calendarPartial ? 'تقویم: پوشش محدود BEA' : `تقویم BEA: ${s.calScore}`
       ];
       if (Number.isFinite(s.rsi)) pills.push(`RSI: ${s.rsi.toFixed(1)}`);
       if (a) {
@@ -4447,7 +4395,8 @@
       const tf = new Intl.DateTimeFormat('fa-IR', {
         timeZone: 'Asia/Tehran', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false
       });
-      const rows = state.calendar.slice(0, 60).map(e => {
+      const upcoming = state.calendar.filter(e => e.timestamp >= Date.now() - 600000);
+      const rows = (upcoming.length ? upcoming : state.calendar.slice(-60)).slice(0, 60).map(e => {
         const impBadge = e.impact === 'high' ? '<span class="sig-badge badge-red">مهم (High)</span>'
           : e.impact === 'medium' ? '<span class="sig-badge badge-orange">متوسط</span>'
           : '<span class="sig-badge badge-blue">کم</span>';
@@ -4457,15 +4406,12 @@
             <td><strong>${escapeHtml(e.currency)}</strong></td>
             <td>${escapeHtml(e.title)}</td>
             <td>${impBadge}</td>
-            <td class="tabular ltr">${escapeHtml(e.previous)}</td>
-            <td class="tabular ltr">${escapeHtml(e.forecast)}</td>
-            <td class="tabular ltr" style="font-weight:700;">${escapeHtml(e.actual)}</td>
           </tr>
         `;
       }).join('');
 
-      wrap.innerHTML = `<table><thead><tr><th>زمان تهران</th><th>ارز</th><th>رویداد</th><th>اهمیت</th><th>قبلی</th><th>پیش‌بینی</th><th>واقعی</th></tr></thead><tbody>${rows}</tbody></table>`;
-      if (state.sources.calendar !== 'ok') { wrap.insertAdjacentHTML('afterbegin', '<div role="status" style="padding:12px;margin-bottom:12px;border:1px solid var(--orange);border-radius:12px;color:var(--orange)">داده‌های ذخیره‌شده ممکن است قدیمی باشند؛ برای به‌روزرسانی دوباره تلاش کنید.</div>'); }
+      wrap.innerHTML = `<table><thead><tr><th>زمان تهران</th><th>ارز</th><th>رویداد</th><th>اهمیت</th></tr></thead><tbody>${rows}</tbody></table>`;
+      if (state.sources.calendar !== 'ok' || !upcoming.length || Date.now() >= nextCalendarAttempt) { wrap.insertAdjacentHTML('afterbegin', '<div role="status" style="padding:12px;margin-bottom:12px;border:1px solid var(--orange);border-radius:12px;color:var(--orange)">داده‌های ذخیره‌شده ممکن است قدیمی باشند؛ برای به‌روزرسانی دوباره تلاش کنید.</div>'); }
     }
 
     function renderPerformance() {
@@ -4575,6 +4521,11 @@
 
     function saveSettingsForm(e) {
       e.preventDefault();
+      if (!e.currentTarget.reportValidity()) return;
+      if (Number(document.getElementById('setRisk').value) > Number(document.getElementById('setMaxRisk').value)) {
+        toast('ریسک هر معامله از سقف ریسک کل بیشتر است', 'warn');
+        return;
+      }
       const riskPerTrade = Math.max(0.001, Number(document.getElementById('setRisk').value) || 0.01);
       const maxRiskInput = Math.max(0.005, Number(document.getElementById('setMaxRisk').value) || 0.03);
       state.account = {
@@ -4626,9 +4577,9 @@
           if (Array.isArray(d.orders)) { state.orders = d.orders; saveLS(KEYS.orders, d.orders); }
           if (Array.isArray(d.signals)) { state.signals = d.signals; saveLS(KEYS.signals, d.signals); }
           if (Array.isArray(d.news)) { state.news = d.news; saveLS(KEYS.news, d.news); }
-          if (Array.isArray(d.calendar)) { state.calendar = d.calendar; saveLS(KEYS.calendar, d.calendar); }
+          if (Array.isArray(d.calendar) && (!d.calendar.length || validCalendar(d.calendar).length)) { state.calendar = validCalendar(d.calendar); state.sources.calendar = state.calendar.length ? 'warn' : 'err'; saveLS(KEYS.calendar, state.calendar); }
           if (d.metalsData) { state.metals = d.metalsData; saveLS(KEYS.metals, d.metalsData); }
-          if (d.oilData) { state.oil = d.oilData; saveLS(KEYS.oil, d.oilData); }
+          if (d.oilData) { state.oil = d.oilData; state.sources.oil = state.oil.price ? 'warn' : 'err'; saveLS(KEYS.oil, d.oilData); }
           if (d.iranData) { state.iran = d.iranData; saveLS(KEYS.iran, d.iranData); }
           reconcileCachedIranData();
           checkAndExpirePendingOrders(true);
@@ -4700,8 +4651,8 @@
         { name: '23. [زنده] نرخ دلار آزاد > 50,000 تومان', pass: Number(state.iran.usd) > 50000 },
         { name: '24. [زنده] طلای 18 عیار معتبر و هم‌راستا با فرمول جهانی', pass: gold18Consistent && Number(state.iran.gold18) > 5000000 },
         { name: '25. [زنده] سکه امامی معتبر و هم‌راستا با ارزش ذاتی', pass: coinConsistent && Number(state.iran.coin) > 50000000 },
-        { name: '26. [زنده] تقویم اقتصادی فعال و دارای داده', pass: state.calendar.length > 0 && state.sources.calendar === 'ok' },
-        { name: '27. [زنده] نقره بدون تخمین نسبت ۸۰ و نفت دارای منبع مشخص', pass: silverNotEstimated && (!state.oil.price || Boolean(state.oil.source)) },
+        { name: '26. [زنده] تقویم اقتصادی فعال و دارای داده', pass: state.calendar.some(e => e.timestamp > Date.now()) && Date.now() < nextCalendarAttempt && state.sources.calendar === 'ok' },
+        { name: '27. [زنده] نقره بدون تخمین نسبت ۸۰ و نفت دارای منبع مشخص', pass: silverNotEstimated && (state.sources.oil === 'ok' && state.oil.price > 0 && Boolean(state.oil.source)) },
         { name: '28. [زنده] لیست سیگنال‌ها تولید شده (> 0)', pass: state.signals.length > 0 }
       ];
 
@@ -4721,7 +4672,7 @@
       signals: ['سیگنال‌ها و سناریوی شرطی', 'امتیازدهی چندتایم‌فریمی، هم‌بستگی، اعتبار زمانی و مدیریت ریسک'],
       orders: ['مدیریت سفارش‌ها', 'ثبت، پیگیری اعتبار زمانی، پایش مجدد و محاسبه سود و زیان'],
       news: ['اخبار اقتصادی و کریپتو', 'تجمیع ۵ فید RSS با تحلیل خودکار جهت بازار'],
-      calendar: ['تقویم اقتصادی', 'زمان‌بندی دقیق رویدادهای مهم به وقت تهران'],
+      calendar: ['تقویم اقتصادی', 'انتشار آمار BEA آمریکا به وقت تهران'],
       performance: ['کارنامه معاملاتی', 'ارزیابی Win Rate، PnL خالص و تاریخچه معاملات'],
       settings: ['تنظیمات و تست سلامت', 'پارامترهای حساب، اعتبار سیگنال و ۲۸ تست خودکار']
     };
@@ -4971,7 +4922,7 @@
       state.orders = loadLS(KEYS.orders, []);
       state.signals = loadLS(KEYS.signals, []);
       state.news = loadLS(KEYS.news, []);
-      state.calendar = loadLS(KEYS.calendar, []);
+      state.calendar = validCalendar(loadLS(KEYS.calendar, []));
       state.metals = loadLS(KEYS.metals, state.metals);
       state.oil = loadLS(KEYS.oil, state.oil);
       state.iran = { ...state.iran, ...loadLS(KEYS.iran, {}) };
@@ -4981,7 +4932,7 @@
       checkAndExpirePendingOrders(true);
 
       if (state.metals.gold) state.sources.metals = 'ok';
-      if (state.oil.price) state.sources.oil = 'ok';
+      if (state.oil.price) state.sources.oil = 'warn';
       if (state.iran.usd) state.sources.iran = state.iran.source === 'official-ref' ? 'warn' : 'ok';
       if (state.news.length) state.sources.news = 'ok';
       if (state.calendar.length) state.sources.calendar = 'warn';
