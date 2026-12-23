@@ -4393,7 +4393,7 @@
           ${o.status === 'CANCELLED' && o.cancelReason ? `<div style="font-size:12.5px;color:var(--orange);margin-bottom:10px;">دلیل لغو: ${escapeHtml(o.cancelReason)}</div>` : ''}
           ${o.status === 'CLOSED' ? `
             <div class="tabular" style="font-size:13px;font-weight:800;margin:10px 0;color:${o.pnl >= 0 ? 'var(--tp-text)' : 'var(--sl-text)'};">
-              نتیجه: ${escapeHtml(o.outcome)} | سود/زیان خالص: <span class="ltr">$${fmtNum(o.pnl)} (${o.realizedR}R)</span>
+              نتیجه: ${escapeHtml(o.outcome)} | سود/زیان خالص (R قبل از کارمزد): <span class="ltr">$${fmtNum(o.pnl)} (${o.realizedR}R)</span>
             </div>
           ` : ''}
           <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;">
@@ -4482,7 +4482,7 @@
         { label: 'کل معاملات بسته‌شده', val: closed.length, color: 'var(--blue)' },
         { label: 'نرخ برد (Win Rate)', val: `${winRate.toFixed(1)}٪`, color: 'var(--green)' },
         { label: 'سود/زیان خالص', val: `$${fmtNum(totalPnl)}`, color: totalPnl >= 0 ? 'var(--green)' : 'var(--red)' },
-        { label: 'میانگین R واقعی', val: `${avgR.toFixed(2)}R`, color: 'var(--purple)' }
+        { label: 'میانگین R قبل از کارمزد', val: `${avgR.toFixed(2)}R`, color: 'var(--purple)' }
       ].map(s => `
         <div class="stat-card glass" style="--accent:${s.color}">
           <div class="stat-label">${s.label}</div>
@@ -4514,7 +4514,7 @@
             </tr>
           `;
         }).join('');
-        histBox.innerHTML = `<div class="table-wrap glass"><table><thead><tr><th>نماد</th><th>نوع</th><th>ورود</th><th>SL / TP1</th><th>نتیجه</th><th>سود/زیان (R)</th><th>زمان بسته شدن</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+        histBox.innerHTML = `<div class="table-wrap glass"><table><thead><tr><th>نماد</th><th>نوع</th><th>ورود</th><th>SL / TP1</th><th>نتیجه</th><th>سود/زیان خالص (R قبل از کارمزد)</th><th>زمان بسته شدن</th></tr></thead><tbody>${rows}</tbody></table></div>`;
       }
     }
 
