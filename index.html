@@ -3438,7 +3438,10 @@
     }
 
     // ==================== CUSTOM SIGNAL CALCULATOR ====================
+    let customSignalVersion = 0;
+    ['customSymbol', 'customStrategy', 'customDirection'].forEach(id => document.getElementById(id).addEventListener('change', () => { customSignalVersion++; state.customSignal = null; document.getElementById('customSignalResult').innerHTML = ''; }));
     async function calcCustomSignal() {
+      const version = ++customSignalVersion; state.customSignal = null;
       const symbol = document.getElementById('customSymbol').value;
       const strategy = document.getElementById('customStrategy').value;
       let direction = document.getElementById('customDirection').value;
@@ -3448,6 +3451,7 @@
       let candles = state.klinesCache[`${symbol}_1h`];
       if (!candles || candles.length < 30) {
         candles = await fetchKlines(symbol, '1h', 220);
+        if (version !== customSignalVersion) return;
         if (candles.length) state.klinesCache[`${symbol}_1h`] = candles;
       }
       if (!candles || candles.length < 30) {
